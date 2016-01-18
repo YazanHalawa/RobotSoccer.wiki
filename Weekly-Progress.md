@@ -1,4 +1,3 @@
-Weekly Progress:
 1/4 - 1/9
 ***
 - Formed team and picked team name (Botnet), and agreed on team policies.
