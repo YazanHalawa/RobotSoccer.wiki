@@ -18,7 +18,7 @@ Type "help", "copyright", "credits" or "license" for more information.
 
 *****************NOTE BEGIN***********************  
 load dependency for python shell  
-***************** NOTE END ***********************  
+*****************NOTE END***********************  
 
 >>> import roboclaw  
 'Roboclaw 2x5a v4.1.3\n\x00C'  
