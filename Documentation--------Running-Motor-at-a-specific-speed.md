@@ -7,7 +7,7 @@ odroid@odroid:~$ python roboclaw.py
 
 *****************NOTE BEGIN***********************  
 runs python in shell  
-***************** NOTE END ***********************   
+*****************NOTE END***********************   
 
 odroid@odroid:~$ python  
 
@@ -29,7 +29,7 @@ Maybe our wiring was wrong, maybe our address was wrong
 
 Configure Roboclaw to Mode 7 - 12ish ... 7 is the best for 1 claw  
 
-***************** NOTE END ***********************  
+*****************NOTE END***********************  
 
 >>> M2Forward(129,64)  
 Traceback (most recent call last):  
@@ -44,7 +44,7 @@ KeyboardInterrupt
 Read info from Encoder on the motor - as you spin by hand or drive the motor.   
 We used this to read from the encoder to see if the roboclaw was connected correctly and stuff  
 Encoder could work when motor is broken  
-***************** NOTE END ***********************  
+*****************NOTE END***********************  
   
 >>> roboclaw.resetEncoderCnts(129)  
 Traceback (most recent call last):  
@@ -66,7 +66,7 @@ TypeError: readM2encoder() takes no argueents (1 given)
 
 *****************NOTE BEGIN***********************  
 Here we read the encoder, then spun the wheel then read again. negative means I spun the wheel backwards , then positive means I spun it forwards  
-***************** NOTE END ***********************  
+*****************NOTE END***********************  
 >>> roboclaw.readM2encoder()  
 (0, 128)  
 >>> roboclaw.readM2encoder()  
@@ -102,13 +102,13 @@ AttributeError: 'module' object has no attribute 'readM2Encoder'
   
 *****************NOTE BEGIN***********************  
 One full spin, about 19820 ticks of the encoder  
-***************** NOTE END ***********************  
+*****************NOTE END***********************  
 >>> roboclaw.readM2encoder()  
 (19809, 129)  
   
 *****************NOTE BEGIN***********************  
 Demonstrates that we set to 1000 tps, but then when we check it we measure close to that, but it is always changing  
-***************** NOTE END ***********************  
+*****************NOTE END***********************  
 >>> roboclaw.SetM2Speed(128,1000)  
 >>> roboclaw.readM2speed()  
 Traceback (most recent call last):  
@@ -122,7 +122,7 @@ TypeError: readM2speed() takes exactly 1 argument (0 given)
 *****************NOTE BEGIN***********************  
 Set to full speed forward . FULL DUTY CYCLE  
 then read the tps from that  
-***************** NOTE END ***********************  
+*****************NOTE END***********************  
 >>> roboclaw.M2Forward(128,127)  
 >>> roboclaw.readM2speed(128)  
 229609  
@@ -150,7 +150,7 @@ then read the tps from that
   
 *****************NOTE BEGIN***********************  
 Brian Knows about this stuff  
-***************** NOTE END ***********************  
+*****************NOTE END***********************  
 For calibration:  
 on this function:  
 >>> roboclaw.SetM2pidq(128,65536,32768,16384,230000)  
