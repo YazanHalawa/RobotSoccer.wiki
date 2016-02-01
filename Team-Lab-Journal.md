@@ -1,4 +1,5 @@
-Feb 1 - 
+Feb 1 
+***
 Current Status
 * One robot assembled - no movement/communication
 * Successful communication with one roboclaw, spinning one wheel 
