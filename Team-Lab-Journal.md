@@ -13,4 +13,6 @@ Methods to Decompose System.
 Both roboclaws are now working, but M2 from the lower claw is not responding 
 >>> roboclaw.M2Forward(129,0) --does nothing
 
+FIX : I re-wired lots of stuff and now it works. I'm not sure the real problem, but it works with the top roboclaw powering 2 instead of 1. 
+
  
