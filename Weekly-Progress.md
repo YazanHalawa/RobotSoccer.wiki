@@ -37,4 +37,26 @@ FIX : I re-wired lots of stuff and now it works. I'm not sure the real problem, 
 - Block Goal
 - Create Testing Criteria
 
+**2-27 - 3/19**
+***
 
+We managed to come up with a State machine implementation for our game Play. This state machine iterates through a bunch of states. There is a state for rushing the ball, correct the angle, attacking the enemy goal, rushing back to the our home goal, and defending the goal.
+
+We realize that there is a lot of inaccuracy with the robot movement. It seems that the robot doesn't always hit the exact position, the gain and position values in the code need to be revised.
+
+Also the kicker was constructed into the robot. It seems that the kicker is not working efficiently as the robot is not at the right distance from the ball when the kicker is initialized. The timing needs to be revised.
+
+**3/20 - 4/10**
+***
+
+The last three weeks we encountered an unprecedented amount of difficulty. We have worked hard by putting in even more hours than we had previously into our robot. 
+
+Starting about three weeks ago until one week ago our robot was experiencing unpredictable behavior. We were in the process of smoothing it’s movement and correcting our angle simultaneously with our movement function. This caused much confusion because for some time we thought the unpredictable behavior was caused due to our alterations. After much time we found that the cause was a physical issue different than the we had been looking for. Our tubing used to send air to the kicker was intravenously impeding one of our wheels to rotate. 
+
+That issue was only discovered two weeks after it started. Which leads to this last week. We had been working on having two robots running at once. However that was giving us its own set of issue, including not being able to flash the OS onto the SD card. We decided at this point it would be best to only have one robot. In switching we had issues including wiring, damaged roboclaws, roboclaws only working with inverted encoders, internal screws catching on wheels, and other issues cause by attempting to fix the initial ones. 
+
+**4/10 - 4/12**
+***
+
+* Finally Got Robot To Function as the first one was.
+* Implemented Some Basic Collision Avoidance Algorithm
