@@ -27,9 +27,9 @@ We expect our field detection algorithms to detect the angles of the robots and 
 
 _The statistical data from our trials is shown below:_
 
-Average Angle Error: 2.43 degrees
-Average Angle Percent Error:  1.35%    
-Standard Deviation of Percent Error: 0.956%  
+* Average Angle Error: 2.43 degrees  
+* Average Angle Percent Error:  1.35%    
+* Standard Deviation of Percent Error: 0.956%  
 
 **Conclusion**
 
