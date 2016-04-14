@@ -30,14 +30,14 @@ FIX : I re-wired lots of stuff and now it works. I'm not sure the real problem, 
 
  
 
-**2-19 - 2/26**
+**2/19 - 2/26**
 ***
 - Second Skills Competition
 - Score Goal 
 - Block Goal
 - Create Testing Criteria
 
-**2-27 - 3/19**
+**2/27 - 3/19**
 ***
 
 We managed to come up with a State machine implementation for our game Play. This state machine iterates through a bunch of states. There is a state for rushing the ball, correct the angle, attacking the enemy goal, rushing back to the our home goal, and defending the goal.
