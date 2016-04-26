@@ -1,0 +1,1 @@
+[Click here to View our Schedule Document](https://github.com/YazanHalawa/RobotSoccer/blob/master/Images%20For%20Documentation/Botnet_Schedule.mpx.pdf)
